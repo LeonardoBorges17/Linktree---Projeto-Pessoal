@@ -50,7 +50,8 @@ button {
 
     --ff: "Roboto", sans-serif;
 
-    --h1: bold 1.5rem/100% var(--ff);
+    --h1: bold 2rem/100% var(--ff);
+    --paragraph: normal 1.5rem/100% var(--ff);
     --desc: normal 1rem/100% var(--ff);
     --link: normal 0.875rem/100% var(--ff);
     --copy: normal 0.65rem/100% var(--ff);

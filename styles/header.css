@@ -1,0 +1,39 @@
+header {
+    & .container {
+        margin-inline: auto;
+
+        & img {
+            width: 9.375rem;
+            height: 9.375rem;
+            border-radius: 50%;
+            background-color: var(--secondary-gray);
+            margin-inline: auto;
+            margin-block: 2rem;
+        }
+
+        & .info-header {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 3.125rem;
+            margin-bottom: 2.375rem;
+
+            & h1 {
+                width: fit-content;
+            }
+
+            & h1 {
+                font: var(--h1);
+                color: var(--primary-gray);
+            }
+
+            & p {
+                width: 90%;
+                font: var(--paragraph);
+                color: var(--primary-gray);
+                text-align: center;
+            }
+        }
+    }
+}
