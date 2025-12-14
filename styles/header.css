@@ -37,3 +37,15 @@ header {
         }
     }
 }
+
+@media(width >= 75em) {
+    header {
+        & .container {
+            & .info-header {
+                & p {
+                    width: 30%;
+                }
+            }
+        }
+    }
+}
