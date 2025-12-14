@@ -1,0 +1,22 @@
+footer {
+    margin-block: 2rem;
+
+    & span {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font: var(--copy);
+    }
+}
+
+@media(width >= 75em) {
+    footer {
+        margin-block: 2.25rem 2rem;
+
+    & span {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+}
