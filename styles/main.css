@@ -13,16 +13,20 @@ main {
       & li {
         width: 18.75rem;
         height: 2.5rem;
-        background-color: var(--secondary-gray);
+        background-color: var(--primary-blue);
         display: flex;
         flex-direction: column;
         justify-content: center;
         text-align: center;
         border-radius: 3.125rem;
 
+          &:hover {
+            transform: scale(1.1);
+          }
+
         & a {
           font: var(--link);
-          color: var(--primary-gray);
+          color: var(--text);
         }
       }
     }
@@ -41,7 +45,7 @@ main {
         & li {
           width: 20rem;
           height: 3rem;
-          background-color: var(--secondary-gray);
+          background-color: var(--primary-blue);
           display: flex;
           flex-direction: column;
           justify-content: center;
@@ -49,9 +53,11 @@ main {
           border-radius: 3.125rem;
 
           & a {
+            margin-inline: auto;
+            width: fit-content;
             font: var(--link);
+            color: var(--text);
             font-size: 1.5rem;
-            color: var(--primary-gray);
           }
         }
       }

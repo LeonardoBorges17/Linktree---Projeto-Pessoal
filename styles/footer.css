@@ -6,6 +6,7 @@ footer {
         align-items: center;
         justify-content: center;
         font: var(--copy);
+        color: var(--primary-gray);
     }
 }
 

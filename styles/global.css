@@ -40,10 +40,10 @@ button {
 :root {
     /* Colors */
 
-    --primary-pink: #D8125B;
+    --primary-blue: #2e5490;
     --secondary-pink: #A3184F;
-    --primary-gray: #2C2E39;
-    --secondary-gray: #888C93;
+    --primary-gray: #393939;
+    --secondary-gray: #515151;
     --text: #F9F9F9;
 
     /* Fonts */
